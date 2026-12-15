@@ -17,6 +17,10 @@
 
 ---
 
+<p align="center">
+  <img src="docs/telas/inventario.png" width="860" alt="Inventário">
+</p>
+
 ## O que ele faz
 
 - **Abre saves do PC e do PS5.** `ER0000.sl2` (Steam) e `memory.dat` (PS5, já decriptado).
@@ -43,6 +47,20 @@
 - **Imagens de todos os itens**, que funcionam offline depois do primeiro download.
 - **Português (Brasil) e English.**
 - **Atualização automática**: o app avisa quando sai uma versão nova.
+
+## Telas
+
+| Início | Saves |
+|---|---|
+| <img src="docs/telas/inicio.png" alt="Início"> | <img src="docs/telas/saves.png" alt="Saves"> |
+
+| Personagem | Inventário |
+|---|---|
+| <img src="docs/telas/personagem.png" alt="Personagem"> | <img src="docs/telas/inventario.png" alt="Inventário"> |
+
+| Importar personagem | Ajustes |
+|---|---|
+| <img src="docs/telas/importar.png" alt="Importar personagem"> | <img src="docs/telas/ajustes.png" alt="Ajustes"> |
 
 ## Como usar
 
